@@ -1,0 +1,1 @@
+import{a as e,i as t,r as n,t as r}from"./pwa.C14qB_Qz.js";function i(e){e.classList.toggle(`is-hidden`,n()||r()!==`installable`)}document.addEventListener(`DOMContentLoaded`,()=>{let n=document.getElementById(`pwa-install-page`);n&&(i(n),t(()=>{i(n)}),n.addEventListener(`click`,()=>{e()}))});
