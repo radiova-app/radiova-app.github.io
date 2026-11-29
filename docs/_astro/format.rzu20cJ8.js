@@ -1,0 +1,1 @@
+function e(e){let t=Math.max(0,Math.floor(e)),n=Math.floor(t/3600),r=Math.floor(t%3600/60),i=t%60;return n>0?`${String(n)}h ${String(r)}m ${String(i)}s`:r>0?`${String(r)}m ${String(i)}s`:`${String(i)}s`}function t(e){if(!e)return``;try{return new URL(e).hostname.replace(/^www\./,``)}catch{return``}}export{t as n,e as t};

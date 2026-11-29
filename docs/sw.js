@@ -5,8 +5,8 @@
 // asset list names every built script and style. Because the file differs on every build with
 // changed assets, browsers install the new worker, which pre-caches one consistent set of
 // pages and assets and removes the caches of older deployments.
-const BUILD_VERSION = '5304d201de';
-const PRECACHE_ASSETS = '/_astro/AppShell.BYb1T7HB.css,/_astro/AppShell.astro_astro_type_script_index_0_lang.Bkg7WwFN.js,/_astro/AppShell.astro_astro_type_script_index_1_lang.C7V_8Tjr.js,/_astro/AppShell.astro_astro_type_script_index_3_lang.D36e9uwm.js,/_astro/AppShell.astro_astro_type_script_index_4_lang.CvM-1SOG.js,/_astro/ClientRouter.astro_astro_type_script_index_0_lang.CnDxeVtR.js,/_astro/auth-bridge-run.GCHa2I3v.js,/_astro/auth-init.DFGxlO18.js,/_astro/consent.C8O_eOIv.js,/_astro/constants.Ds8zNk5_.js,/_astro/dashboard.Cv2HxGdU.js,/_astro/db.D7NhhxfU.js,/_astro/dom.BF_B5gD-.js,/_astro/downloads.CuKx1eap.js,/_astro/downloads.astro_astro_type_script_index_0_lang.B0qvW6sD.js,/_astro/downloads.astro_astro_type_script_index_0_lang.Bem77tHY.js,/_astro/downloads.astro_astro_type_script_index_0_lang.DP-B8NLw.js,/_astro/index.astro_astro_type_script_index_0_lang.BEZmcIin.js,/_astro/index.astro_astro_type_script_index_0_lang.BqrlcLR7.js,/_astro/index.astro_astro_type_script_index_0_lang.CEQCnBDD.js,/_astro/index.astro_astro_type_script_index_0_lang.DbB5jkw7.js,/_astro/playlist.C9__Yjmn.js,/_astro/playlists.41l8GiIy.css,/_astro/playlists.BDDFRRt5.css,/_astro/playlists.CjMAnCnp.js,/_astro/playlists.RXPnMBSp.css,/_astro/playlists.astro_astro_type_script_index_0_lang.BzZoeArn.js,/_astro/playlists.astro_astro_type_script_index_0_lang.ChWdMrk9.js,/_astro/playlists.astro_astro_type_script_index_0_lang.s8zFyQtO.js,/_astro/preload-helper.DygEbaNj.js,/_astro/privacy.astro_astro_type_script_index_0_lang.BDt9rn_x.js,/_astro/privacy.astro_astro_type_script_index_0_lang.Xrmrmfxw.js,/_astro/privacy.astro_astro_type_script_index_0_lang.ZPQMHr18.js,/_astro/pwa.D4tsLoVo.js,/_astro/refresh-on-sync.DXhOb2lI.js,/_astro/reset-data.B90cBWmk.js,/_astro/rolldown-runtime.DK3Fl9T5.js,/_astro/src.DKgp6E09.js,/_astro/src.D_3_zM2C.js';
+const BUILD_VERSION = '8864ca30e0';
+const PRECACHE_ASSETS = '/_astro/AnalyticsPage.astro_astro_type_script_index_0_lang.En5wgur5.js,/_astro/AppShell.CuA4ZY4x.css,/_astro/AppShell.astro_astro_type_script_index_0_lang.BwJU8sJT.js,/_astro/AppShell.astro_astro_type_script_index_1_lang.BHJFueXl.js,/_astro/AppShell.astro_astro_type_script_index_3_lang.CbK9ZjJP.js,/_astro/AppShell.astro_astro_type_script_index_4_lang.BPKySfgv.js,/_astro/ClientRouter.astro_astro_type_script_index_0_lang.CnDxeVtR.js,/_astro/DownloadsPage.astro_astro_type_script_index_0_lang.D4NNcTQ8.js,/_astro/PlaylistsPage.astro_astro_type_script_index_0_lang.Dod4YWry.js,/_astro/SettingsPage.astro_astro_type_script_index_0_lang.D1rLSWaP.js,/_astro/analytics.7skjRh7m.js,/_astro/auth-bridge-run.GCHa2I3v.js,/_astro/auth-init.DhvuoyEp.js,/_astro/consent.CkVy5uWm.js,/_astro/constants.Ds8zNk5_.js,/_astro/dashboard.DE7YzT4I.js,/_astro/db.CPO8WS0v.js,/_astro/dom.BF_B5gD-.js,/_astro/format.rzu20cJ8.js,/_astro/i18n.buYz6u_u.js,/_astro/index.astro_astro_type_script_index_0_lang.BRx_ACfX.js,/_astro/index.astro_astro_type_script_index_0_lang.CM1ftTvl.js,/_astro/index.astro_astro_type_script_index_0_lang.DbB5jkw7.js,/_astro/index.astro_astro_type_script_index_0_lang.DfwwgFFT.js,/_astro/playlist.B2bB_ayK.js,/_astro/preload-helper.DygEbaNj.js,/_astro/privacy.astro_astro_type_script_index_0_lang.CIYaZG0G.js,/_astro/privacy.astro_astro_type_script_index_0_lang.CwgtwATF.js,/_astro/privacy.astro_astro_type_script_index_0_lang.DBQM8pk1.js,/_astro/pwa.D4tsLoVo.js,/_astro/refresh-on-sync.BVe1gJox.js,/_astro/reset-data.CTtHoanM.js,/_astro/rolldown-runtime.DK3Fl9T5.js,/_astro/settings.GY1vlaeQ.js,/_astro/src.BAGe3VZf.js,/_astro/src.CqdZJlyM.js';
 
 const CACHE_PREFIX = 'radiova-';
 const CACHE = cacheNameFor(BUILD_VERSION);
@@ -17,6 +17,9 @@ const CACHE = cacheNameFor(BUILD_VERSION);
 const STATIC_URLS = [
   '/',
   '/playlists/',
+  '/settings/',
+  '/analytics/',
+  '/profile/',
   '/downloads/',
   '/about/',
   '/help/',
@@ -24,6 +27,9 @@ const STATIC_URLS = [
   '/terms/',
   '/uk/',
   '/uk/playlists/',
+  '/uk/settings/',
+  '/uk/analytics/',
+  '/uk/profile/',
   '/uk/downloads/',
   '/uk/about/',
   '/uk/help/',
@@ -31,6 +37,9 @@ const STATIC_URLS = [
   '/uk/terms/',
   '/de/',
   '/de/playlists/',
+  '/de/settings/',
+  '/de/analytics/',
+  '/de/profile/',
   '/de/downloads/',
   '/de/about/',
   '/de/help/',
@@ -46,9 +55,9 @@ const STATIC_URLS = [
 
 const PAGE_PATHS = [
   '/', '/uk', '/de',
-  '/playlists', '/downloads', '/about', '/help', '/privacy', '/terms', '/support',
-  '/uk/playlists', '/uk/downloads', '/uk/about', '/uk/help', '/uk/privacy', '/uk/terms', '/uk/support',
-  '/de/playlists', '/de/downloads', '/de/about', '/de/help', '/de/privacy', '/de/terms', '/de/support',
+  '/playlists', '/settings', '/analytics', '/profile', '/downloads', '/about', '/help', '/privacy', '/terms', '/support',
+  '/uk/playlists', '/uk/settings', '/uk/analytics', '/uk/profile', '/uk/downloads', '/uk/about', '/uk/help', '/uk/privacy', '/uk/terms', '/uk/support',
+  '/de/playlists', '/de/settings', '/de/analytics', '/de/profile', '/de/downloads', '/de/about', '/de/help', '/de/privacy', '/de/terms', '/de/support',
 ];
 
 self.addEventListener('install', (event) => {
