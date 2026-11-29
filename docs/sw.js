@@ -5,8 +5,8 @@
 // asset list names every built script and style. Because the file differs on every build with
 // changed assets, browsers install the new worker, which pre-caches one consistent set of
 // pages and assets and removes the caches of older deployments.
-const BUILD_VERSION = '63f6fbfbef';
-const PRECACHE_ASSETS = '/_astro/AppShell.astro_astro_type_script_index_0_lang.Bkg7WwFN.js,/_astro/AppShell.astro_astro_type_script_index_1_lang.BMkCHpeT.js,/_astro/AppShell.astro_astro_type_script_index_3_lang.CqJFSw5Y.js,/_astro/AppShell.astro_astro_type_script_index_4_lang.CvM-1SOG.js,/_astro/AppShell.i5Z1eLho.css,/_astro/ClientRouter.astro_astro_type_script_index_0_lang.CnDxeVtR.js,/_astro/auth-bridge-run.GCHa2I3v.js,/_astro/auth-init.DFGxlO18.js,/_astro/consent.C8O_eOIv.js,/_astro/constants.Ds8zNk5_.js,/_astro/dashboard.Cv2HxGdU.js,/_astro/db.D7NhhxfU.js,/_astro/dom.BF_B5gD-.js,/_astro/downloads.BmvO57Rr.js,/_astro/downloads.astro_astro_type_script_index_0_lang.DEmp2lHf.js,/_astro/downloads.astro_astro_type_script_index_0_lang.DbGcHTG8.js,/_astro/downloads.astro_astro_type_script_index_0_lang.zxDe97Kx.js,/_astro/index.astro_astro_type_script_index_0_lang.BEZmcIin.js,/_astro/index.astro_astro_type_script_index_0_lang.BqrlcLR7.js,/_astro/index.astro_astro_type_script_index_0_lang.CEQCnBDD.js,/_astro/index.astro_astro_type_script_index_0_lang.DbB5jkw7.js,/_astro/playlist.C9__Yjmn.js,/_astro/playlists.-8fD93dC.css,/_astro/playlists.CfK8rX68.css,/_astro/playlists.CjMAnCnp.js,/_astro/playlists.Drwy3gH2.css,/_astro/playlists.astro_astro_type_script_index_0_lang.BzZoeArn.js,/_astro/playlists.astro_astro_type_script_index_0_lang.ChWdMrk9.js,/_astro/playlists.astro_astro_type_script_index_0_lang.s8zFyQtO.js,/_astro/preload-helper.DygEbaNj.js,/_astro/privacy.astro_astro_type_script_index_0_lang.BDt9rn_x.js,/_astro/privacy.astro_astro_type_script_index_0_lang.Xrmrmfxw.js,/_astro/privacy.astro_astro_type_script_index_0_lang.ZPQMHr18.js,/_astro/pwa.C14qB_Qz.js,/_astro/refresh-on-sync.DXhOb2lI.js,/_astro/reset-data.B90cBWmk.js,/_astro/rolldown-runtime.DK3Fl9T5.js,/_astro/src.DKgp6E09.js,/_astro/src.D_3_zM2C.js';
+const BUILD_VERSION = '5304d201de';
+const PRECACHE_ASSETS = '/_astro/AppShell.BYb1T7HB.css,/_astro/AppShell.astro_astro_type_script_index_0_lang.Bkg7WwFN.js,/_astro/AppShell.astro_astro_type_script_index_1_lang.C7V_8Tjr.js,/_astro/AppShell.astro_astro_type_script_index_3_lang.D36e9uwm.js,/_astro/AppShell.astro_astro_type_script_index_4_lang.CvM-1SOG.js,/_astro/ClientRouter.astro_astro_type_script_index_0_lang.CnDxeVtR.js,/_astro/auth-bridge-run.GCHa2I3v.js,/_astro/auth-init.DFGxlO18.js,/_astro/consent.C8O_eOIv.js,/_astro/constants.Ds8zNk5_.js,/_astro/dashboard.Cv2HxGdU.js,/_astro/db.D7NhhxfU.js,/_astro/dom.BF_B5gD-.js,/_astro/downloads.CuKx1eap.js,/_astro/downloads.astro_astro_type_script_index_0_lang.B0qvW6sD.js,/_astro/downloads.astro_astro_type_script_index_0_lang.Bem77tHY.js,/_astro/downloads.astro_astro_type_script_index_0_lang.DP-B8NLw.js,/_astro/index.astro_astro_type_script_index_0_lang.BEZmcIin.js,/_astro/index.astro_astro_type_script_index_0_lang.BqrlcLR7.js,/_astro/index.astro_astro_type_script_index_0_lang.CEQCnBDD.js,/_astro/index.astro_astro_type_script_index_0_lang.DbB5jkw7.js,/_astro/playlist.C9__Yjmn.js,/_astro/playlists.41l8GiIy.css,/_astro/playlists.BDDFRRt5.css,/_astro/playlists.CjMAnCnp.js,/_astro/playlists.RXPnMBSp.css,/_astro/playlists.astro_astro_type_script_index_0_lang.BzZoeArn.js,/_astro/playlists.astro_astro_type_script_index_0_lang.ChWdMrk9.js,/_astro/playlists.astro_astro_type_script_index_0_lang.s8zFyQtO.js,/_astro/preload-helper.DygEbaNj.js,/_astro/privacy.astro_astro_type_script_index_0_lang.BDt9rn_x.js,/_astro/privacy.astro_astro_type_script_index_0_lang.Xrmrmfxw.js,/_astro/privacy.astro_astro_type_script_index_0_lang.ZPQMHr18.js,/_astro/pwa.D4tsLoVo.js,/_astro/refresh-on-sync.DXhOb2lI.js,/_astro/reset-data.B90cBWmk.js,/_astro/rolldown-runtime.DK3Fl9T5.js,/_astro/src.DKgp6E09.js,/_astro/src.D_3_zM2C.js';
 
 const CACHE_PREFIX = 'radiova-';
 const CACHE = cacheNameFor(BUILD_VERSION);
@@ -36,6 +36,7 @@ const STATIC_URLS = [
   '/de/help/',
   '/de/privacy/',
   '/de/terms/',
+  '/manifest.webmanifest',
   '/icons/favicon-32.png',
   '/icons/icon-192.png',
   '/icons/icon-512.png',
@@ -139,6 +140,8 @@ function decideStrategy(request, origin) {
   if (url.origin === origin) {
     if (url.pathname.startsWith('/_astro/')) return 'asset';
     if (url.pathname.startsWith('/icons/') || url.pathname.startsWith('/assets/')) return 'static';
+    // The app manifest is pre-cached with the build: offline, the browser re-reads it without error.
+    if (url.pathname === '/manifest.webmanifest') return 'static';
     const path = url.pathname.replace(/\/+$/, '') || '/';
     if (PAGE_PATHS.includes(path)) return 'page';
   }

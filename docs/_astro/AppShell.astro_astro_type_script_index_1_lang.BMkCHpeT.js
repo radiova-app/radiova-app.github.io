@@ -1,1 +1,0 @@
-import{r as e,s as t}from"./consent.C8O_eOIv.js";t().then(()=>{`serviceWorker`in navigator&&e(`offline`)&&(window.addEventListener(`load`,()=>{navigator.serviceWorker.register(`/sw.js`).catch(()=>{})}),navigator.serviceWorker.addEventListener(`controllerchange`,()=>{window.location.reload()}))});
