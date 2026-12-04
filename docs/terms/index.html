@@ -5,19 +5,25 @@
 		if (env.document.referrer && new URL(env.document.referrer).origin === env.location.origin) return null;
 		const navigation = env.performance.getEntriesByType("navigation")[0];
 		if (navigation && navigation.type !== "navigate") return null;
+		let target;
 		try {
-			if (JSON.parse(env.localStorage.getItem("radiova-consent") ?? "null")?.status === "accepted" && env.localStorage.getItem("radiova-lang")) return null;
+			const stored = JSON.parse(env.localStorage.getItem("radiova-consent") ?? "null")?.status === "accepted" ? env.localStorage.getItem("radiova-lang") : null;
+			if (stored === "en") return null;
+			if (stored === "uk" || stored === "de") target = stored;
 		} catch {}
-		const languages = env.navigator.languages?.length ? env.navigator.languages : [env.navigator.language ?? "en"];
-		for (const tag of languages) {
-			const base = tag.toLowerCase().split("-")[0];
-			if (base === "en") return null;
-			const target = base === "uk" || base === "ru" ? "uk" : base === "de" ? "de" : null;
-			if (target) {
-				const next = `/${target}${path}${env.location.search}${env.location.hash}`;
-				env.location.replace(next);
-				return next;
+		if (!target) {
+			const languages = env.navigator.languages?.length ? env.navigator.languages : [env.navigator.language ?? "en"];
+			for (const tag of languages) {
+				const base = tag.toLowerCase().split("-")[0];
+				if (base === "en") return null;
+				target = base === "uk" || base === "ru" ? "uk" : base === "de" ? "de" : null;
+				if (target) break;
 			}
+		}
+		if (target) {
+			const next = `/${target}${path}${env.location.search}${env.location.hash}`;
+			env.location.replace(next);
+			return next;
 		}
 	} catch {}
 	return null;
