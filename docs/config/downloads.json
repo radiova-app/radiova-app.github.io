@@ -28,10 +28,10 @@
   },
   "zip": {
     "name": "Manual ZIP",
-    "status": "coming-soon",
+    "status": "available",
     "description": "Manual extension installation",
     "group": "browser",
-    "url": ""
+    "url": "https://raw.githubusercontent.com/radiova-app/radiova-extension-builds/master/releases/v1.2.0/chrome/radiova-chrome-v1.2.0.zip"
   },
   "android": {
     "name": "Android",
