@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/auth-init.DBRa2lPT.js","_astro/rolldown-runtime.DK3Fl9T5.js","_astro/preload-helper.DygEbaNj.js","_astro/consent.DRpYfVcM.js","_astro/settings.DVtNK5tV.js","_astro/db.BmNVIAcR.js","_astro/i18n.A8VlhPvT.js","_astro/constants.B3ygDZHg.js"])))=>i.map(i=>d[i]);
-import{t as e}from"./preload-helper.DygEbaNj.js";e(()=>import(`./auth-init.DBRa2lPT.js`).then(e=>e.t),__vite__mapDeps([0,1,2,3,4,5,6,7]));
