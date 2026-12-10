@@ -7,24 +7,27 @@
   },
   "chrome": {
     "name": "Chrome",
-    "status": "coming-soon",
+    "status": "available",
     "description": "Chrome extension",
     "group": "browser",
-    "url": ""
+    "icon": "/icons/browsers/chrome.svg",
+    "url": "https://chromewebstore.google.com/detail/radiova/mkdalffhhbepmlmemonfcijfjecdmkhg"
   },
   "edge": {
     "name": "Edge",
     "status": "coming-soon",
     "description": "Edge extension",
     "group": "browser",
+    "icon": "/icons/browsers/edge.svg",
     "url": ""
   },
   "firefox": {
     "name": "Firefox",
-    "status": "coming-soon",
+    "status": "available",
     "description": "Firefox extension",
     "group": "browser",
-    "url": ""
+    "icon": "/icons/browsers/firefox.svg",
+    "url": "https://addons.mozilla.org/en-US/firefox/addon/radiova/"
   },
   "zip": {
     "name": "Manual ZIP",
