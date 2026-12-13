@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-13T00:00:00Z",
+  "components": {
+    "chrome": { "latest": null, "next": null },
+    "edge": { "latest": null, "next": null },
+    "firefox": { "latest": null, "next": null },
+    "web": { "latest": null, "next": null },
+    "pwa": { "latest": null, "next": null },
+    "catalog": { "latest": null, "next": null }
+  }
+}

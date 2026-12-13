@@ -1,0 +1,1 @@
+function e(e,t=document,n=window){let r=!1,i=()=>{r||(r=!0,e())};t.readyState===`complete`?i():(t.addEventListener(`DOMContentLoaded`,i,{once:!0}),n.addEventListener(`load`,i,{once:!0}))}export{e as t};
